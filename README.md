@@ -27,10 +27,16 @@ GridOverlay adalah aplikasi Windows Desktop C# .NET 8 WPF untuk Windows 10/11 64
 
 ## Publish Release x64 tanpa installer
 
-Jalankan PowerShell dari root repository:
+Cara paling mudah dari Command Prompt atau PowerShell di root repository:
+
+```bat
+.\scripts\publish-win-x64.cmd
+```
+
+Jika ingin menjalankan file PowerShell langsung pada mesin yang membatasi script execution policy, gunakan bypass hanya untuk proses ini:
 
 ```powershell
-.\scripts\publish-win-x64.ps1
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\publish-win-x64.ps1
 ```
 
 Output executable single-file akan tersedia di:
